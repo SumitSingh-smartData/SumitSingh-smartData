@@ -140,30 +140,6 @@ Focused on developing intelligent applications, scalable backend systems, and AI
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=SumitSingh-smartData&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumitSingh-smartData&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Top Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=SumitSingh-smartData&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 <p align="center">
