@@ -1,7 +1,7 @@
 
 <!-- ================= PROFILE HEADER ================= -->
 
-<h1 align="center">Hi 👋, I'm Sumit Singh</h1>
+<h1 align="center">Hi 👋, I'm smartData AI Dev</h1>
 
 <h3 align="center">AI/ML Developer | Python Developer | Full-Stack Developer</h3>
 
